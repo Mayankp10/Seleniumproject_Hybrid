@@ -1,0 +1,8 @@
+Demo\pageobjects\checkOutPage.class
+Demo\Resources\ExtentReporterNG.class
+sele\AbstractComponent\AbstractComponent.class
+Demo\pageobjects\OrderPage.class
+Demo\pageobjects\LandingPage.class
+Demo\pageobjects\ProductCatalogue.class
+Demo\pageobjects\cartPage.class
+Demo\pageobjects\confirmPage.class
